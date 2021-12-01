@@ -1,6 +1,6 @@
 # CSE 110 - Red Pandas - Development Folder Structure
 
-[Back to Table of Contents](README.md)
+[Back to Table of Contents](Home)
 
 ## Overview
 This document covers the way our repo is structured from a development standpoint.
@@ -14,8 +14,8 @@ Inside the `source/` folder, we have the following files/folders:
 * `components/`: All of the interface code (HTML/CSS/JS) for every page on the site. Each component of the site has its own folder inside `source/components/`.
   * `components/core/`: Contains the yummy recipes generic component that all pages inherit from. The generic component contains boilerplate code to make the component work so it doesn't have to be repeated on every page.
 * `core/`: All of the core functionality of the site (code that applies everywhere).
-  * `core/routing/`: The router functionality (see [router explanation](./router-explanation.md)).
-  * `core/database/`: The database functionality (see [firebase explanation](./firebase-explanation.md)).
+  * `core/routing/`: The router functionality (see [Router Explanation](Router-Explanation)).
+  * `core/database/`: The database functionality (see [Firebase Explanation](Firebase-Explanation)).
 * `models/`: The code we used to model the initial JSON for our recipes.
   * `models/json/`: The raw and parsed JSON files directly from the Spoonacular API.
   * `models/scripts/`: Any scripts used to parse the JSON.
@@ -23,7 +23,7 @@ Inside the `source/` folder, we have the following files/folders:
   * `static/common/`: Common static files (default recipe image, etc.)
   * `static/font-awesome/`: Font awesome icon pack library
   * `static/[component-name]/`: Any images, etc. that are specific to that component.
-* `index.html`: The initial HTML file that is rendered when the user goes to the site. It imports the global styling, core JS files, and component JS files (see [router explanation](./router-explanation.md)).
+* `index.html`: The initial HTML file that is rendered when the user goes to the site. It imports the global styling, core JS files, and component JS files (see [Router Explanation](Router-Explanation)).
 * `main.js`: Any global JS that should be run (unused at the moment).
 * `styles.css`: Any global styling that should apply to the whole page.
 
