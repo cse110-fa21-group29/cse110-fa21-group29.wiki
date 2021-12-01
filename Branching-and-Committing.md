@@ -1,6 +1,6 @@
 # CSE 110 - Red Pandas - Branching and Committing
 
-[Back to Table of Contents](README.md)
+[Back to Table of Contents](Home)
 
 ## Overview
 This documentation covers the standards we are using to organize our branches and commits.
@@ -24,11 +24,11 @@ We have 6 branch types in our repo:
    3. These MUST follow the naming scheme described below.
    4. The workflow to create and merge a fix branch is the same as a feature branch.
 
-3. `develop`: Represents the DEVELOPMENT codebase. This is directly linked to the subdomain [dev.yummyrecipesapp.com](dev.yummyrecipesapp.com) so any push to `develop` automatically deploys the changes to the DEV website (see [firebase explanation](firebase-explanation.md)).
+3. `develop`: Represents the DEVELOPMENT codebase. This is directly linked to the subdomain [dev.yummyrecipesapp.com](dev.yummyrecipesapp.com) so any push to `develop` automatically deploys the changes to the DEV website (see [Firebase Explanation](Firebase-Explanation)).
    1. This branch is NOT protected, meaning any one can push to it directly without creating a PR first.
    2. However, please ONLY push non-development files directly to `develop`. All development changes should be made with PRs.
    
-4. `main`: Represents the MAIN (LIVE) codebase. This is directly linked to the domain [yummyrecipesapp.com](yummyrecipesapp.com) so any push to `main` automatically deploys the changes to the MAIN website (see [firebase explanation](firebase-explanation.md)).
+4. `main`: Represents the MAIN (LIVE) codebase. This is directly linked to the domain [yummyrecipesapp.com](yummyrecipesapp.com) so any push to `main` automatically deploys the changes to the MAIN website (see [Firebase Explanation](Firebase-Explanation)).
    1. This branch is _protected_, meaning no one can push to it directly without creating a PR first.
 
 5. `releases/[number]`: These branches don't exist just yet, but will be used as a "bridge" between the `develop` and `main` branches when we actually want to go live.
