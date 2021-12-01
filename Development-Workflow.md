@@ -1,6 +1,6 @@
 # CSE 110 - Red Pandas - Development Workflow
 
-[Back to Table of Contents](README.md)
+[Back to Table of Contents](Home)
 
 ## Overview
 This document covers the workflow that all developers should follow.
