@@ -1,6 +1,6 @@
 # CSE 110 - Red Pandas - Component Structure
 
-[Back to Table of Contents](README.md)
+[Back to Table of Contents](Home)
 
 ## Overview
 This document will cover the file/folder structure of a component, along with how to add a new component.
@@ -10,7 +10,7 @@ This document will cover the file/folder structure of a component, along with ho
 * Adding a new component
 
 ## Component structure
-A _component_ is a section of the page. It is NOT a full HTML page, but instead a WebComponent that gets injected into the `index.html` file via the router (see [router explanation](router-explanation.md)).
+A _component_ is a section of the page. It is NOT a full HTML page, but instead a WebComponent that gets injected into the `index.html` file via the router (see [`router.js` comments](../blob/develop/source/core/routing/router.js)).
 
 Each component has the following structure (for example, let's use the recipe details component):
 * `components/recipe-details/`
