@@ -1,7 +1,7 @@
 # Bug Reporting
 ### Step 1: Create Issue on GitHub
 Title follows commitlint structure.
-> bug(name of page): Basic description of bug.  
+> bug(name-of-page): basic description of bug  
 
 ### Step 2: Description of bug.
 First line inside the description of the issue should be a sentence describing what the bug is. 
