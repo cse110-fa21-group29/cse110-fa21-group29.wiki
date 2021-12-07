@@ -6,6 +6,7 @@
 ## Git Documentation
 * [Development Workflow](Development-Workflow)
 * [Branching and Committing](Branching-and-Committing)
+* [Bug Reporting Procedure](Bug-Reporting-Structure)
 
 ## Repo Structure Documentation
 * [Development Folder Structure](Development-Folder-Structure)
